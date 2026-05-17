@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+temp_frame.jpg
+attendance.csv
+known-faces/
+.deepface/
+*.h5

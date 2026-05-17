@@ -1,0 +1,6 @@
+deepface
+opencv-python-headless
+pandas
+streamlit
+openpyxl
+tf-keras
